@@ -37,7 +37,7 @@ The goal of this project is to:
 
 - `a_chatbot_using_llm.ipynb` – Main Python script containing PDF processing, LLM pipeline, and Gradio interface  
 - `cse.pdf` – PDF document used for Q&A (CSE Department info)  
-- `project.png` – Screenshot or illustration of the project   
+- `project.png` – Screenshot of the project   
 - `README.md` – Project documentation 
 
 ---
